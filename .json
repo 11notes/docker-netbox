@@ -3,7 +3,7 @@
   "name": "netbox",
   "root": "/netbox",
   "semver": {
-    "version": "4.7.7"
+    "version": "4.7.8"
   },
   "readme": {
     "description": "run netbox rootless",
